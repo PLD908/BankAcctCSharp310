@@ -38,7 +38,7 @@ My purpose for creating this software is to gain hands-on experience with object
 [
   {
     "AccountNumber": "001",
-    "Owner": "Rachel Ukpabi",
+    "Owner": "Divine Oluyede",
     "Balance": 500.00,
     "Transactions": [
       {
